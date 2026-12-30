@@ -61,4 +61,4 @@ That's how I did it — change a number, look at the picture.
 想多一點花、換顏色、中央垂柳大一點，改 `episodes/tamsui.py`
 裡的數字再跑一次就好。我也是這樣邊改邊看的。
 
-<sub>Engine: formflux by Sxnjiq, MIT License. The Tamsui senrin episode is mine. / 引擎 formflux by Sxnjiq，MIT 授權。淡水千輪這支是我寫的。</sub>
+
