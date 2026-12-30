@@ -2,22 +2,9 @@
 
 ![preview](preview.png)
 
-New Year's Eve in Tamsui, the way I wanted to see it: the Danjiang Bridge
-shrinks to a thin line of light on the horizon, and Japanese senrin
-fireworks take over the whole sky.
+New Year's Eve in Tamsui
 
-淡水跨年，我想要的畫面是這樣：淡江大橋縮成地平線上一條細細的光線，
-日本千輪煙火把整個天空塞滿。
-
-The bridge builds itself first, like a tower lighting up floor by floor.
-Then little points of light shoot up one by one, burst open, droop, and
-fade — bloom after bloom until the sky is full. None of it is a drawn
-image; the bridge, the fireworks, even the reflections on the river are
-all characters from the code itself.
-
-橋會先自己搭起來，像101一層一層亮上去。然後小光點一顆顆往上竄、
-到頂爆開、下垂、淡掉，一朵接一朵開滿天空。畫面裡沒有一張是畫出來的圖，
-橋、煙火、連河面倒影，全部都是程式碼的字元拼出來的。
+淡水跨年
 
 15 seconds, 1920×1080, silent. / 15 秒，1920×1080，無聲。
 
